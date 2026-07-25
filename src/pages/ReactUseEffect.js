@@ -7,7 +7,7 @@ function ReactUseEffect() {
         {
             title: "Import Hooks",
             description:
-                "useState ane useEffect import karo.",
+                "Import useState and useEffect.",
             file: "Users.jsx",
             code:
                 `import { useState, useEffect } from "react";`
@@ -15,7 +15,7 @@ function ReactUseEffect() {
         {
             title: "Create State",
             description:
-                "API data store karva mate state banao.",
+                "Create a state to store the API data.",
             file: "Users.jsx",
             code:
                 `const [users, setUsers] = useState([]);`
@@ -23,7 +23,7 @@ function ReactUseEffect() {
         {
             title: "Fetch API using useEffect",
             description:
-                "Component load thay tyare API call karo.",
+                "Make an API call when the component loads.",
             file: "Users.jsx",
             code:
                 `useEffect(() => {
@@ -41,7 +41,7 @@ fetch("https://jsonplaceholder.typicode.com/users")
         {
             title: "Display API Data",
             description:
-                "users array ne map() kari screen par display karo.",
+                "Display the users array on the screen using map().",
             file: "Users.jsx",
             code:
                 `return (

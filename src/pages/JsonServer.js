@@ -7,7 +7,7 @@ function JsonServer() {
         {
             title: "Install JSON Server",
             description:
-                "JSON Server install karva mate niche no command run karo.",
+                "Run the following command to install JSON Server.",
             file: "Terminal",
             language: "bash",
             code:
@@ -16,7 +16,7 @@ function JsonServer() {
         {
             title: "Create db.json",
             description:
-                "Project root ma db.json file create karo.",
+                "Create a db.json file in the project root.",
             file: "db.json",
             language: "json",
             code:
@@ -30,7 +30,7 @@ function JsonServer() {
 }`
         },
         {
-            title: "Start JSON Server",
+            title: "Start the JSON Server.",
             description:
                 "JSON server start karo.",
             file: "Terminal",

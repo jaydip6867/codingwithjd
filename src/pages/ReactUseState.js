@@ -6,19 +6,19 @@ function ReactUseState() {
     const steps = [
         {
             title: "Import useState",
-            description: "React mathi useState import karo.",
+            description: "Import useState from React",
             file: "Counter.jsx",
             code: `import { useState } from "react";`
         },
         {
             title: "Create State",
-            description: "State variable create karo.",
+            description: "Create a state variable.",
             file: "Counter.jsx",
             code: `const [count, setCount] = useState(0);`
         },
         {
             title: "Update State",
-            description: "Button click thi state update karo.",
+            description: "Update the state when the button is clicked.",
             file: "Counter.jsx",
             code: `button onClick={() => setCount(count + 1)}>
 Increment
@@ -26,7 +26,7 @@ Increment
         },
         {
             title: "Display State",
-            description: "State screen par display karo.",
+            description: "Display the state on the screen.",
             file: "Counter.jsx",
             code: `<h2>Count : {count}</h2>`
         },

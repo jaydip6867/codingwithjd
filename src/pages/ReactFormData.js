@@ -6,7 +6,7 @@ function ReactFormData() {
     const steps = [
         {
             title: "Create Form",
-            description: "HTML form banao.",
+            description: "Create an HTML form.",
             file: "Form.jsx",
             code: `<form>
 
@@ -18,19 +18,19 @@ function ReactFormData() {
         },
         {
             title: "Create FormData",
-            description: "Submit event ma FormData object banao.",
+            description: "Create a FormData object in the submit event.",
             file: "Form.jsx",
             code: `const formData = new FormData(e.target);`
         },
         {
             title: "Read Values",
-            description: "FormData mathi values melavo.",
+            description: "Retrieve the values from the FormData object.",
             file: "Form.jsx",
             code: `console.log(formData.get("name"));`
         },
         {
             title: "Submit Form",
-            description: "preventDefault vapro.",
+            description: "Use preventDefault().",
             file: "Form.jsx",
             code: `const handleSubmit=(e)=>{
 
@@ -44,7 +44,7 @@ console.log(formData.get("name"));
         },
         {
             title: "Complete Component",
-            description: "Complete FormData Example.",
+            description: "Run the following command to install JSON Server.",
             file: "Form.jsx",
             code: `function Form(){
 

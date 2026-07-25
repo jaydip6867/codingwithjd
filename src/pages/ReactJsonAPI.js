@@ -7,7 +7,7 @@ function ReactJsonAPI() {
         {
             title: "Install Axios",
             description:
-                "Axios package install karo.",
+                "Install the Axios package.",
 
             file: "Terminal",
             code:
@@ -16,7 +16,7 @@ function ReactJsonAPI() {
         {
             title: "Import Axios",
             description:
-                "Component ma axios import karo.",
+                "Import Axios into the component.",
             file: "Users.jsx",
             code:
                 `import axios from "axios";
@@ -25,7 +25,7 @@ import { useEffect, useState } from "react";`
         {
             title: "Create State",
             description:
-                "API data store karva mate state banao.",
+                "Create a state to store the API data.",
 
             file: "Users.jsx",
             code:
@@ -34,7 +34,7 @@ import { useEffect, useState } from "react";`
         {
             title: "Fetch API",
             description:
-                "useEffect ni andar GET request moklo.",
+                "Send a GET request inside useEffect.",
             file: "Users.jsx",
             code:
                 `useEffect(() => {
@@ -52,7 +52,7 @@ import { useEffect, useState } from "react";`
         {
             title: "Display Data",
             description:
-                "API data screen par batavo.",
+                "Display the API data on the screen.",
             file: "Users.jsx",
             code:
                 `return (
