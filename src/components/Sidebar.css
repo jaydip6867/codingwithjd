@@ -1,0 +1,36 @@
+.sidebar{
+    position:fixed;
+    top:70px;
+    left:0;
+    bottom:70px;
+    width:280px;
+    background:#ffffff;
+    border-right:1px solid #E2E8F0;
+    padding:25px;
+    overflow-y:auto;
+    z-index:900;
+}
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #0F172A;
+}
+.lesson {
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    color: #334155;
+    font-size: 16px;
+}
+.lesson:hover {
+    background: #EFF6FF;
+    color: #2563EB;
+}
+.sidebarLink{
+    text-decoration: none;
+}
+.sidebarLink.active .lesson {
+    background: #2563EB;
+    color: white;
+}

@@ -1,0 +1,21 @@
+.codeContainer {
+    background: #0D1117;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.fileName {
+    background: #161B22;
+    color: white;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+pre {
+    padding: 20px;
+    color: #E6EDF3;
+    overflow: auto;
+    font-family: "Fira Code";
+    font-size: 15px;
+}
